@@ -20,11 +20,12 @@ a{display:inline-block;margin:4px;background:#2d6a4f;color:#fff;text-decoration:
 <h1>Esta página no existe… todavía</h1>
 <p>Puede que el enlace haya cambiado con el rediseño.</p>
 <p lang="eu"><b class="eu">Orri hau ez dago… oraindik</b>Baliteke esteka aldatu izana birdiseinuarekin.</p>
-<a id="home" href="/">Volver al inicio →</a> <a id="home-eu" href="/eu/" lang="eu">Itzuli hasierara →</a>
+<p lang="en"><b class="eu">This page doesn’t exist… yet</b>The link may have changed with the redesign.</p>
+<a id="home" href="/">Volver al inicio →</a> <a id="home-eu" href="/eu/" lang="eu">Itzuli hasierara →</a> <a id="home-en" href="/en/" lang="en">Back to home →</a>
 </main>
 <script>
 // En GitHub Pages el sitio vive en /carlospmendiola-site/
-if (location.pathname.indexOf("/carlospmendiola-site/") === 0) { document.getElementById("home").href = "/carlospmendiola-site/"; document.getElementById("home-eu").href = "/carlospmendiola-site/eu/"; }
+if (location.pathname.indexOf("/carlospmendiola-site/") === 0) { document.getElementById("home").href = "/carlospmendiola-site/"; document.getElementById("home-eu").href = "/carlospmendiola-site/eu/"; document.getElementById("home-en").href = "/carlospmendiola-site/en/"; }
 </script>
 </body>
 </html>
