@@ -10,6 +10,7 @@ Quitar esa línea de cada `index.html` cuando el sitio se publique en el dominio
 
 ```
 index.html                         Home
+eu/                                Versión en euskera (misma estructura, rutas en euskera)
 sobre-mi/                          Trayectoria e historia
 servicios/                         Servicios, proceso y FAQ
 casos-de-estudio/                  Listado + eugenio-ibarzabal/ + carlospmendiola-com/
@@ -23,6 +24,12 @@ assets/img/                        Imágenes WebP optimizadas
 ```
 
 Las rutas son relativas, así que funciona igual en GitHub Pages (`/carlospmendiola-site/`) que en la raíz de un dominio.
+
+## Idiomas
+
+Castellano en la raíz y euskera en `eu/` (niri-buruz, zerbitzuak, kasu-azterketak, proiektu-gehiago,
+harremanetarako). Cada página enlaza a su equivalente con el selector ES/EU de la cabecera y con
+`<link rel="alternate" hreflang>`. Si cambias un texto en castellano, cambia también su página en `eu/`.
 
 ## Ver en local
 

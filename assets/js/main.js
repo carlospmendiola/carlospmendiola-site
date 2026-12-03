@@ -45,7 +45,7 @@
       var label = btn.querySelector("span") || btn;
       var original = label.textContent;
       var done = function () {
-        label.textContent = "¡Copiado!";
+        label.textContent = btn.getAttribute("data-copied") || "¡Copiado!";
         setTimeout(function () { label.textContent = original; }, 1800);
       };
       if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () {});
