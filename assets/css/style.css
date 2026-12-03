@@ -483,6 +483,12 @@ strong { font-weight: 650; }
 .tl-media { max-width: 400px; width: 100%; }
 .tl-item:nth-child(odd) .tl-media { justify-self: end; }
 .tl-media img { border-radius: var(--r); box-shadow: var(--shadow); width: 100%; aspect-ratio: 346 / 211; object-fit: cover; background: #fff; }
+.tl-card {
+  aspect-ratio: 346 / 211; border-radius: var(--r); background: var(--green-soft);
+  display: grid; place-content: center; text-align: center; gap: .3rem; padding: 20px;
+}
+.tl-card b { font-family: var(--display); font-weight: 400; font-size: 2.6rem; line-height: 1; color: var(--green-d); }
+.tl-card span { font-size: .9rem; color: var(--ink-2); }
 .tl-year { font-family: var(--display); font-size: 1.1rem; color: var(--green); font-variation-settings: "opsz" 24; font-weight: 600; }
 .tl-text h3 { margin: .2rem 0 .5rem; }
 .tl-text p { color: var(--ink-2); }
